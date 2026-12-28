@@ -29,7 +29,7 @@ addEventListener('keydown',e=>{if(!an||!T[e.code]||e.metaKey||e.ctrlKey||e.altKe
 const S0=document.getElementById('stick'),K=S0.firstElementChild;let sp=null;const sm=e=>{const r=S0.getBoundingClientRect(),m=r.width/2;let a=(e.clientX-r.left-m)/m,b=(e.clientY-r.top-m)/m;const l=Math.hypot(a,b);if(l>1){a/=l;b/=l}stick=[a,-b];K.style.transform=`translate(${a*m*.6}px,${b*m*.6}px)`};
 S0.onpointerdown=e=>{sp=e.pointerId;S0.setPointerCapture(sp);sm(e)};S0.onpointermove=e=>{if(e.pointerId==sp)sm(e)};S0.onpointerup=S0.onpointercancel=()=>{sp=null;stick=[0,0];K.style.transform=''};
 const setz=(n,w9)=>{const[[a,b],[u,v,w]]=ORT[n];x=a;y=b;h=hb=boden(x,y,w9??0);[ya,ni]=blick(u-x,v-y,w-h-1.65)};
-return{get an(){return an},ort:()=>[x,y,h],wand,boden,frei:(a,b,c)=>{const o=hb;hb=c;const r=frei(a,b);hb=o;return r},
+return{get an(){return an},ort:()=>[x,y,h],blick:()=>[ya,ni],dreh(a,b){ya=a;ni=b},wand,boden,frei:(a,b,c)=>{const o=hb;hb=c;const r=frei(a,b);hb=o;return r},
 ein(n,ab){an=true;O.enabled=false;p0.copy(cam.position);q0.copy(cam.quaternion);ein=RM?1:0;setz(n);if(ab){[x,y]=ab;h=hb=boden(x,y,ab[4]??0);[ya,ni]=blick(ab[2]-x,ab[3]-y,-.3)}cam.near=.15;cam.far=9000;weg=null},
 aus(){an=false;O.enabled=true;cam.near=1;cam.far=9000;O.target.copy(ze);weg=null;tasten.clear();stick=[0,0];zieh=null},
 /* Der Erzähler führt: zu Fuß, bei Bedarf durchs Tor */
