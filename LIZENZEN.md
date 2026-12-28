@@ -20,6 +20,7 @@ Für Bestandteile aus fremden Quellen gelten die Lizenzen in den folgenden Tabel
 | Wald, Wege, Häuser in `assets/daten` und `src/wege.js`, `quellen/osm.json.gz` | © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Auch die daraus abgeleiteten Daten stehen unter der ODbL |
 | Wald, Felder, Orte, Häuser in `assets/daten/fern.*`, `quellen/fern/osm_fern.json.gz` | © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Höhen in `assets/daten/fern.*`, `quellen/fern/hoehen` | Terrain Tiles (Mapzen, AWS Open Data). Produced using Copernicus data and information funded by the European Union, EU-DEM layers. Daten geändert (Ausschnitt, umgerechnet) | [Namensnennung nach Quelle](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) |
+| Mittelhochdeutsche Liedtexte in `src/rolle.js` | Die Lieder Gottfrieds von Neifen, hg. von Moriz Haupt, Leipzig 1851, https://www.gutenberg.org/ebooks/43903. Übertragungen eigens für dieses Projekt | gemeinfrei, Übertragungen CC BY-SA 4.0 |
 
 ## Bilder in `assets/belege`
 
