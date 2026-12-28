@@ -40,7 +40,7 @@ Die genauen Links stehen in `src/belege.js` und in den Nachweisen der Seite.
 
 Nachzeichnung des „Blankenhornschen Stammbaums“ von C. Adolf Strattmann, Stuttgart 1908, nach dem [Foto von Hungchaka](https://commons.wikimedia.org/wiki/File:Blankenhorn_Stammbaum_Museum_M%C3%BCllheim.jpg), 2025, und eigenen Fotos. Restauriert, ergänzt und neu beschriftet. Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Auch der Zierrahmen der Bedienung stammt von dort.
 
-**Offen:** Die Lizenz des Fotos deckt das Foto ab, nicht das abgebildete Werk. Das Todesjahr Strattmanns ist nicht ermittelt. Gemeinfrei ist die Tafel in Deutschland, wenn er vor 1956 gestorben ist.
+Das Foto ist seit dem 9. April 2025 auf Wikimedia Commons unter dieser Lizenz veröffentlicht. Lebensdaten von Strattmann sind nicht ermittelt. Wer Rechte an der Tafel von 1908 hat oder Hinweise dazu kennt, meldet sich bitte über die Issues dieses Repos.
 
 ## Weitere Bausteine
 

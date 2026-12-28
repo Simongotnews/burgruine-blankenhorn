@@ -2,7 +2,9 @@
 
 Ein erzählter 3D-Film im Browser über die Burgruine Blankenhorn bei Eibensbach, vom Wald um 1100 über die bewohnte Burg bis zur Ruine von heute. Danach kann man selbst durch die Burg gehen. Grundlage sind ein eigener Scan vom 17. Februar 2024 und das amtliche Geländemodell.
 
-Ansehen: `docs/index.html` im Browser öffnen. Die Datei enthält alles und lädt nichts nach.
+**Ansehen:** https://simongotnews.github.io/burgruine-blankenhorn/ (rund 21 MB, am besten am Rechner und mit Ton)
+
+Ohne Internet geht es auch: `docs/index.html` herunterladen und im Browser öffnen. Die Datei enthält alles und lädt nichts nach.
 
 ## Aufbau
 

@@ -10,3 +10,5 @@ privat/
 *.HEIC
 *.heic
 druckdaten/
+# Kopien, die ein Dateiabgleich anlegt
+* 2.*
