@@ -18,6 +18,8 @@ Für Bestandteile aus fremden Quellen gelten die Lizenzen in den folgenden Tabel
 |---|---|---|
 | Gelände in `assets/daten`, `quellen/dgm1_4km.npz` | Datenquelle: LGL, www.lgl-bw.de, dl-de/by-2-0. Digitales Geländemodell DGM1, Daten geändert (Ausschnitt, umgerechnet) | [Datenlizenz Deutschland, Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) |
 | Wald, Wege, Häuser in `assets/daten` und `src/wege.js`, `quellen/osm.json.gz` | © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Auch die daraus abgeleiteten Daten stehen unter der ODbL |
+| Wald, Felder, Orte, Häuser in `assets/daten/fern.*`, `quellen/fern/osm_fern.json.gz` | © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| Höhen in `assets/daten/fern.*`, `quellen/fern/hoehen` | Terrain Tiles (Mapzen, AWS Open Data). Produced using Copernicus data and information funded by the European Union, EU-DEM layers. Daten geändert (Ausschnitt, umgerechnet) | [Namensnennung nach Quelle](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) |
 
 ## Bilder in `assets/belege`
 

@@ -16,6 +16,7 @@ const teile = {
   '/*__ROLL__*/': Object.entries(alle('tafel/rahmen', '.webp', webp)).map(([n, u]) => `--${n}:url(${u})`).join(';'),
   __FONTS__: schrift('Fondamento', 'normal', 'fondamento/files/fondamento-latin-400-normal.woff2') + schrift('Fondamento', 'italic', 'fondamento/files/fondamento-latin-400-italic.woff2') + schrift('IM Fell DW Pica', 'normal', 'im-fell-dw-pica/files/im-fell-dw-pica-latin-400-normal.woff2'),
   __DATA__: b64(join(A, 'daten/daten.bin.gz')),
+  __ICON__: 'data:image/svg+xml;base64,' + b64(join(A, 'favicon.svg')),
   __RING__: webp(join(A, 'ring.webp')),
   __STIMME__: JSON.stringify(alle('stimme', '.m4a', p => 'data:audio/mp4;base64,' + b64(p))),
   __MUSIK__: JSON.stringify(alle('musik', '.mp3', b64)),
@@ -26,6 +27,8 @@ const teile = {
   __FILM__: JSON.stringify('data:video/mp4;base64,' + b64(join(A, 'film/schmiede.mp4'))),
   __LEUTE__: JSON.stringify(b64(join(A, 'figuren/leute.bin.gz'))),
   __LMETA__: lies(join(A, 'figuren/leute.json'), 'utf8'),
+  __FERN__: b64(join(A, 'daten/fern.bin.gz')),
+  __FMETA__: lies(join(A, 'daten/fern.json'), 'utf8'),
   __META__: lies(join(A, 'daten/daten.json'), 'utf8'),
   __JS__: js.text.replaceAll('</script', '<\\/script'),
 };
