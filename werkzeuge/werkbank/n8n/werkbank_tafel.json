@@ -1,0 +1,152 @@
+{
+ "name": "Werkbank: Tafel restaurieren",
+ "nodes": [
+  {
+   "id": "a1",
+   "name": "Von Hand starten",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {}
+  },
+  {
+   "id": "a2",
+   "name": "Formular",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    200
+   ],
+   "webhookId": "werkbank-formular",
+   "parameters": {
+    "formTitle": "Werkbank",
+    "formDescription": "Rechnet nur auf diesem Rechner.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "projekt",
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "schritt",
+       "fieldType": "dropdown",
+       "requiredField": true,
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "alles"
+         },
+         {
+          "option": "stich"
+         },
+         {
+          "option": "mischen"
+         },
+         {
+          "option": "restaurieren"
+         },
+         {
+          "option": "lesen"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "a3",
+   "name": "Auftrag",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    240,
+    100
+   ],
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "p",
+       "name": "projekt",
+       "type": "string",
+       "value": "={{ $json.projekt || \"tafel\" }}"
+      },
+      {
+       "id": "s",
+       "name": "schritt",
+       "type": "string",
+       "value": "={{ $json.schritt || \"alles\" }}"
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "a4",
+   "name": "Werkbank",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    480,
+    100
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "=http://host.docker.internal:8791/{{ $json.schritt }}",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ projekt: $json.projekt }) }}",
+    "options": {
+     "timeout": 900000
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Von Hand starten": {
+   "main": [
+    [
+     {
+      "node": "Auftrag",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Formular": {
+   "main": [
+    [
+     {
+      "node": "Auftrag",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Auftrag": {
+   "main": [
+    [
+     {
+      "node": "Werkbank",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

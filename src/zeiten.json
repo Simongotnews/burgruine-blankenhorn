@@ -1,0 +1,736 @@
+{
+"stamm": {
+"d": 16.93,
+"nach": 3.02,
+"s": [
+0.0,
+10.16
+],
+"u": [
+[
+0.0,
+"Hoch über dem Zabergäu, wo der Stromberg seine bewaldeten Rücken aus dem Nebel hebt,"
+],
+[
+4.9,
+"liegt eine Lichtung, hinter deren alten Bäumen eine gewaltige Mauer aufragt,"
+],
+[
+10.16,
+"und mit ihr ein Name, der noch immer durch die Lüfte klingt, so hell wie das blanke Horn,"
+],
+[
+15.68,
+"an das er erinnert."
+]
+]
+},
+"weg": {
+"d": 17.1,
+"nach": 1.8,
+"s": [
+0.0,
+2.94
+],
+"u": [
+[
+0.0,
+"Um das Jahr 1200 stand hier oben vermutlich noch keine Burg,"
+],
+[
+2.94,
+"und wer damals dem Rennweg folgte, jener alten Straße,"
+],
+[
+6.78,
+"die sich über den Höhenzug des Strombergs zog,"
+],
+[
+9.68,
+"der wanderte durch den dichten Laubwald bis dorthin,"
+],
+[
+12.62,
+"während tief unter ihm die Felder und Dörfer des Zabergäus im Dunst lagen."
+]
+]
+},
+"bau": {
+"d": 22.04,
+"nach": 2.11,
+"s": [
+0.0,
+6.86,
+9.82,
+15.64
+],
+"u": [
+[
+0.0,
+"Das änderte sich um 1220, als die Herren von Neuffen beschlossen,"
+],
+[
+4.56,
+"auf diesem Berg eine Burg zu errichten."
+],
+[
+6.86,
+"Bald erfüllte der Klang von Hämmern den Wald,"
+],
+[
+9.82,
+"und Kräne hoben an alten Seilen Steine empor, von denen mancher mehr als eine Tonne wog,"
+],
+[
+15.64,
+"während viele der Steinmetze ihr eigenes Zeichen in die Quader schlugen,"
+],
+[
+19.36,
+"an denen man bis heute ihre Arbeit erkennen kann."
+]
+]
+},
+"schild": {
+"d": 18.76,
+"nach": 1.19,
+"s": [
+0.0,
+7.72
+],
+"u": [
+[
+0.0,
+"Weil der Hang auf fast allen Seiten steil abfällt und nur der Süden einem Angreifer offen stand,"
+],
+[
+5.54,
+"hoben die Bauleute dort zwei tiefe Gräben aus"
+],
+[
+7.72,
+"und errichteten dahinter eine Schildmauer,"
+],
+[
+9.9,
+"die mit ihren achtzehn Metern Höhe und drei Metern Stärke wie eine Felswand aufragt und alles schützte,"
+],
+[
+17.2,
+"was in ihrem Rücken lag."
+]
+]
+},
+"tor": {
+"d": 16.59,
+"nach": 1.26,
+"s": [
+0.0,
+3.3,
+9.68
+],
+"u": [
+[
+0.0,
+"Der Weg hinein führte im Westen durch ein rundbogiges Tor,"
+],
+[
+3.3,
+"durch das so viele Jahre lang Karren rollten,"
+],
+[
+5.84,
+"dass ihre Räder tiefe Rillen in den Fels gegraben haben,"
+],
+[
+9.68,
+"und wer bis in das Wohnhaus gelangen wollte, musste dort noch ein schweres Fallgatter passieren,"
+],
+[
+15.0,
+"das den Eingang bewachte."
+]
+]
+},
+"palas": {
+"d": 25.71,
+"nach": 1.59,
+"s": [
+0.0,
+4.02,
+16.36,
+21.02
+],
+"u": [
+[
+0.0,
+"Wie die Menschen darin wohnten, lässt sich bis heute noch an den Wänden ablesen,"
+],
+[
+4.02,
+"denn in diesen Reihen kleiner Löcher ruhten einst die Balken der Stockwerke."
+],
+[
+8.72,
+"Die Fenster sitzen tief in Nischen,"
+],
+[
+11.64,
+"die sich nach innen weit öffnen und nach außen zu kleinen Schlitzen verengen."
+],
+[
+16.36,
+"Rätselhaft bleibt die Tür in sechs Metern Höhe, die heute ins Leere führt"
+],
+[
+21.02,
+"und an der vielleicht einmal ein kleiner Wehrbau aus Holz hing."
+]
+]
+},
+"dach": {
+"d": 16.11,
+"nach": 1.74,
+"s": [
+0.0,
+11.38
+],
+"u": [
+[
+0.0,
+"Wie die fertige Burg aussah, hat niemand im Bild festgehalten,"
+],
+[
+3.84,
+"doch weil man vor ihren Mauern alte Dachziegel fand"
+],
+[
+7.54,
+"und eine spätere Nachricht von Holz und Dächern berichtete,"
+],
+[
+11.38,
+"darf sie hier noch einmal unter ihrem Dach stehen, so, wie es gewesen sein könnte."
+]
+]
+},
+"name1241": {
+"d": 16.39,
+"nach": 2.51,
+"s": [
+0.0,
+8.76
+],
+"u": [
+[
+0.0,
+"Am achtzehnten Oktober 1241 wurde auf der Burg eine Urkunde ausgestellt,"
+],
+[
+4.3,
+"in der Heinrich von Neuffen mit Zustimmung seiner Söhne Heinrich und Gottfried sein Wort gab,"
+],
+[
+8.76,
+"und in diesem Schriftstück steht zum ersten Mal jener Name, den die Burg bis heute trägt:"
+],
+[
+15.5,
+"Blankenhorn."
+]
+]
+},
+"hof": {
+"d": 23.66,
+"nach": 2.59,
+"s": [
+0.0,
+3.84,
+10.5,
+16.66
+],
+"u": [
+[
+0.0,
+"An einem gewöhnlichen Morgen könnte es hier oben so zugegangen sein:"
+],
+[
+3.84,
+"Während der Hahn kräht und das erste Licht langsam über die Mauern steigt,"
+],
+[
+8.16,
+"schürt der Schmied sein Feuer,"
+],
+[
+10.5,
+"Hühner laufen scharrend über den Hof,"
+],
+[
+12.44,
+"und aus dem Backofen zieht der Duft von frischem Brot herüber,"
+],
+[
+16.66,
+"bis nach einem langen Arbeitstag alle bei Brei und Bier beisammensitzen und die Zeit der Geschichten beginnt."
+]
+]
+},
+"kinder": {
+"d": 16.9,
+"nach": 2.0,
+"s": [
+0.0,
+3.82
+],
+"u": [
+[
+0.0,
+"Zu denen, die hier vermutlich aufwuchsen, gehörten Rudolf und Maria,"
+],
+[
+3.82,
+"die Kinder von Mechthild und Gottfried von Neuffen,"
+],
+[
+6.62,
+"denen die Burg später zu je einer Hälfte gehören sollte und deren Vater nicht nur ein Burgherr war,"
+],
+[
+12.46,
+"sondern auch ein Dichter, dessen Lieder weit über dessen Mauern bekannt wurden."
+]
+]
+},
+"saenger": {
+"d": 25.01,
+"nach": 2.29,
+"s": [
+0.0,
+3.7,
+12.92,
+19.34
+],
+"u": [
+[
+0.0,
+"Gottfried von Neuffen zählt zu den Minnesängern der Stauferzeit,"
+],
+[
+3.7,
+"und seine Lieder beginnen gern mit dem Erwachen des Sommers oder mit der Kälte des Winters,"
+],
+[
+9.12,
+"ehe sie von einer Liebe erzählen, die unerwidert bleibt."
+],
+[
+12.92,
+"Im Codex Manesse, der berühmten Liederhandschrift, stehen 109 Strophen unter seinem Namen,"
+],
+[
+19.34,
+"und obwohl die Melodien verklungen sind, haben seine Worte fast acht Jahrhunderte überdauert."
+]
+]
+},
+"sommer": {
+"d": 11.18,
+"nach": 2.47,
+"s": [
+0.0,
+6.08
+],
+"u": [
+[
+0.0,
+"Im Sommer, wenn das Korn golden auf den Feldern stand,"
+],
+[
+3.36,
+"begann für die Menschen die Zeit der Ernte,"
+],
+[
+6.08,
+"und sobald das meiste eingebracht war, hatten sie allen Grund, miteinander zu feiern."
+]
+]
+},
+"winter": {
+"d": 25.18,
+"nach": 3.17,
+"s": [
+0.0,
+5.1,
+11.04,
+13.8,
+20.06
+],
+"u": [
+[
+0.0,
+"Wenn später der Schnee die Dächer und die kahlen Bäume bedeckte, wurde es still um die Burg,"
+],
+[
+5.1,
+"und weil die Kälte durch alle Mauern drang, rückten die Bewohner am Kachelofen zusammen,"
+],
+[
+11.04,
+"dessen Wärme die langen Abende erhellte"
+],
+[
+13.8,
+"und an dem vielleicht auch die Sage vom wilden Ritter Wolf von Blankenhorn erzählt wurde,"
+],
+[
+20.06,
+"bis der Frühling den Schnee schmelzen ließ und der Kreislauf des Jahres von Neuem begann."
+]
+]
+},
+"erben": {
+"d": 28.22,
+"nach": 2.23,
+"s": [
+0.0,
+7.66,
+17.16
+],
+"u": [
+[
+0.0,
+"Als das Erbe zwischen Rudolf und Maria geteilt wurde, bestand Blankenhorn aus zwei Hälften,"
+],
+[
+5.24,
+"von denen jede ihren eigenen Weg nahm,"
+],
+[
+7.66,
+"denn Rudolf gab seinen Anteil erst als Pfand aus der Hand,"
+],
+[
+11.7,
+"löste ihn wieder ein und verkaufte ihn 1296 schließlich an Gerlach von Breuberg,"
+],
+[
+17.16,
+"während Marias Hälfte durch ihre Heirat mit Ulrich von Magenheim an eine Familie aus"
+],
+[
+22.64,
+"der Nachbarschaft kam und später über ihre Tochter an ihren Enkel Burkhard von Hohenberg überging."
+]
+]
+},
+"einig": {
+"d": 29.85,
+"nach": 2.7,
+"s": [
+0.0,
+8.5,
+21.7
+],
+"u": [
+[
+0.0,
+"Rudolfs Schwiegersohn, Konrad von Flügelau, holte die verkaufte Hälfte noch einmal zurück,"
+],
+[
+5.6,
+"ehe sie an den Grafen von Eberstein überging,"
+],
+[
+8.5,
+"und am achtzehnten Oktober 1321, auf den Tag genau achtzig Jahre nach jener Urkunde,"
+],
+[
+14.96,
+"in der zum ersten Mal der Name Blankenhorn stand,"
+],
+[
+17.32,
+"verkaufte Burkhard seinen Anteil an den Grafen Eberhard von Württemberg."
+],
+[
+21.7,
+"Spätestens also 1327 gehörte auch die andere Hälfte den Württembergern,"
+],
+[
+26.88,
+"sodass aus zwei Teilen wieder eine Burg wurde."
+]
+]
+},
+"forst": {
+"d": 32.82,
+"nach": 1.83,
+"s": [
+0.0,
+12.72,
+21.72
+],
+"u": [
+[
+0.0,
+"Da die große Handelsstraße inzwischen durch Brackenheim führte, wurde es ruhiger auf dem Berg,"
+],
+[
+5.26,
+"und die Grafen gaben die Burg zweimal als Pfand fort,"
+],
+[
+8.9,
+"erst nach Mainz und später an die Herren von Neipperg."
+],
+[
+12.72,
+"Neues Leben kam 1462, als hier oben der Forstmeister einzog,"
+],
+[
+18.48,
+"der über die weiten Wälder des Strombergs wachte,"
+],
+[
+21.72,
+"und zehn Jahre danach erhielt der Ritter Hermann von Sachsenheim die Burg als Lehen,"
+],
+[
+25.98,
+"samt Brunnen, Garten und einem Stück Wald, wofür er versprach,"
+],
+[
+30.42,
+"sie in einem guten Zustand zu erhalten."
+]
+]
+},
+"verfall": {
+"d": 27.66,
+"nach": 2.79,
+"s": [
+0.0,
+8.98,
+18.02
+],
+"u": [
+[
+0.0,
+"Doch es kam anders,"
+],
+[
+1.1,
+"denn schon 1479 ließ der Forstmeister Bartholomäus Lutz der Burg"
+],
+[
+5.7,
+"das Dach abnehmen und das Holz und die Ziegel verkaufen."
+],
+[
+8.98,
+"So konnten Regen,"
+],
+[
+10.64,
+"Frost und Sonne freien Zugang erhalten und der Wald"
+],
+[
+13.66,
+"über viele Sommer und Winter hinweg langsam wieder näher rücken."
+],
+[
+18.02,
+"Währenddessen kamen die Menschen aus den Dörfern und trugen Steine ins Tal hinunter,"
+],
+[
+22.76,
+"von denen manche in Eibensbach noch heute in Häusern und Weinbergmauern stecken."
+]
+]
+},
+"kieser": {
+"d": 15.89,
+"nach": 3.01,
+"s": [
+0.0,
+12.78
+],
+"u": [
+[
+0.0,
+"Zweihundert Jahre später hielt Andreas Kieser,"
+],
+[
+3.2,
+"der im Auftrag des Herzogs die Wälder des Landes aufnahm,"
+],
+[
+6.96,
+"auch die Ruine in einem kleinen Bild fest, auf dem die hohe Mauer und das Tor zu erkennen sind"
+],
+[
+12.78,
+"und auf der Mauerkrone bereits die Büsche wachsen."
+]
+]
+},
+"heute": {
+"d": 11.77,
+"nach": 1.88,
+"s": [
+0.0,
+3.7
+],
+"u": [
+[
+0.0,
+"Bis heute ragt die mächtige Schildmauer zwischen den Bäumen empor,"
+],
+[
+3.7,
+"und aus den Aufnahmen einer Drohne, die sie von allen Seiten umflogen hat,"
+],
+[
+7.78,
+"ist diese Ruine hier Stein für Stein neu nachempfunden worden."
+]
+]
+},
+"himmel": {
+"d": 15.5,
+"nach": 2.35,
+"s": [
+0.0,
+9.46
+],
+"u": [
+[
+0.0,
+"Wer sie heute besichtigen möchte, kann über die Himmelsleiter aufsteigen,"
+],
+[
+4.94,
+"einen steilen Stufenweg, der sich mitten durch den Wald nach oben zieht,"
+],
+[
+9.46,
+"bis sich die Bäume allmählich lichten und hinter den letzten Stämmen die Mauern der Burg sichtbar werden."
+]
+]
+},
+"spuren": {
+"d": 23.77,
+"nach": 2.48,
+"s": [
+0.0,
+4.4,
+9.12,
+14.38
+],
+"u": [
+[
+0.0,
+"Dabei bewahrt die Ruine noch manches, was sich erst auf den zweiten Blick zeigt,"
+],
+[
+4.4,
+"etwa die kleinen Löcher in den Quadern, in denen einst die Zange des Krans griff,"
+],
+[
+9.12,
+"oder einen verschütteten Keller, den Radarmessungen unter dem Gras vermuten lassen,"
+],
+[
+14.38,
+"und mehr als tausend Fundstücke erzählen vom Leben auf der Burg, darunter Scherben,"
+],
+[
+19.64,
+"Glas und Kacheln jener Öfen, an denen man sich im Winter wärmte."
+]
+]
+},
+"name": {
+"d": 26.97,
+"nach": 2.43,
+"s": [
+0.0,
+2.94,
+10.78,
+20.22,
+24.32
+],
+"u": [
+[
+0.0,
+"Der Name Blankenhorn trägt zwei alte Wörter in sich,"
+],
+[
+2.94,
+"denn blank bedeutete einmal hell,"
+],
+[
+4.82,
+"und das Horn stammt wohl aus dem Wappen der Herren von Neuffen,"
+],
+[
+8.12,
+"die drei Hörner in ihrem Schild führten."
+],
+[
+10.78,
+"Im Jahre 1383 trägt ihn auch ein Mann, Conz Blankenhorn,"
+],
+[
+16.38,
+"mit dem am Fuß des Stammbaums die Geschichte einer Familie beginnt,"
+],
+[
+20.22,
+"aus deren Stamm über Generationen hinweg Äste und Zweige wuchsen,"
+],
+[
+24.32,
+"von denen jeder einen neuen Namen trägt."
+]
+]
+},
+"kreis": {
+"d": 24.74,
+"nach": 5.0,
+"s": [
+0.0,
+4.4,
+8.98,
+12.36,
+16.3
+],
+"u": [
+[
+0.0,
+"Ob diese Familien von den Burgherren abstammen, lässt sich heute nicht mehr belegen,"
+],
+[
+4.4,
+"und doch leuchten in ihren Wappen drei silberne Hörner auf rotem Grund auf,"
+],
+[
+8.98,
+"genau wie einst auf dem Schild der Herren von Neuffen,"
+],
+[
+12.36,
+"sodass Zeichen und Name bis heute miteinander verbunden sind,"
+],
+[
+16.3,
+"und wenn der Wind über die alten Mauern streicht, dann ist es,"
+],
+[
+20.1,
+"als klänge noch immer der Name in der Luft: Blankenhorn."
+]
+]
+}
+}

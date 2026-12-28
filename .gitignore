@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+._*
+__pycache__/
+.venv/
+.bau/
+.env*
+# Familienfotos und Zwischenstände der Werkbank bleiben privat
+privat/
+*.HEIC
+*.heic
+druckdaten/

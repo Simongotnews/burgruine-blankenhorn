@@ -1,0 +1,7 @@
+{"titel":"Blankenhornscher Stammbaum, drei Fotos übereinander","ausgabe":"../privat/tafel","blatt":[2432,3502],"papier":[168,205,233],
+"fotos":[{"name":"museum","datei":"../../../Blankenhorn_Stammbaum_Museum_Müllheim.jpg","ecken":[[32,37],[1585,45],[1642,2276],[45,2342]]},
+{"name":"familie_nah","datei":"../privat/IMG_9082.HEIC","drehen":90},{"name":"familie_ganz","datei":"../privat/IMG_9081.HEIC","drehen":90}],
+"bereiche":{"schild":{"box":[1740,2880,2392,3452],"massstab":4,"text":true,"streifen":5,"abschrift":"tafel_schild.txt"},
+"titel":{"box":[95,3245,715,3445],"massstab":4,"text":true,"streifen":1,"abschrift":"tafel_titel.txt"},
+"stamm":{"box":[1070,2740,1310,3330],"massstab":4,"text":true,"streifen":3},
+"zeichenstein":{"box":[1370,3160,1600,3310],"massstab":5},"landschaft":{"box":[1230,2700,1800,3460],"massstab":2}}}

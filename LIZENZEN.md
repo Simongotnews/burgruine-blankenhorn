@@ -1,0 +1,52 @@
+# Lizenzen und Herkunft
+
+Stand 28.12.2026. Bilder sind verkleinert oder zugeschnitten, soweit nicht anders angegeben.
+
+## Eigene Teile
+
+Programmcode, 3D-Modell aus eigenem Scan, eigene Bilder, Texte, Musik und Geräusche: **Lizenz noch nicht festgelegt, bis dahin alle Rechte vorbehalten.** Ausgenommen sind die Bestandteile, die auf den unten genannten Daten und Werken beruhen.
+
+Die Stimme (`assets/stimme`) ist eine persönliche Aufnahme. Sie darf nicht zum Nachbilden der Stimme verwendet werden.
+
+## Daten
+
+| Teil | Quelle | Lizenz |
+|---|---|---|
+| Gelände in `assets/daten`, `quellen/dgm1_4km.npz` | Datenquelle: LGL, www.lgl-bw.de, dl-de/by-2-0. Digitales Geländemodell DGM1, Daten geändert (Ausschnitt, umgerechnet) | [Datenlizenz Deutschland, Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) |
+| Wald, Wege, Häuser in `assets/daten` und `src/wege.js`, `quellen/osm.json.gz` | © OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Auch die daraus abgeleiteten Daten stehen unter der ODbL |
+
+## Bilder in `assets/belege`
+
+| Datei | Urheber und Quelle | Lizenz |
+|---|---|---|
+| mauer | K. Jähne, 2014, [Commons](https://commons.wikimedia.org/wiki/File:Burgruine_Blankenhorn_Eibensbach_Schildmauer_v_W_20140216.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| zeichen, tor, palas | Geak, 2017, Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| lieder | 5R-MFT, Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| kieser | Andreas Kieser, 1684, Landesarchiv Baden-Württemberg, H 107/16 Bd. 5 Bl. 14 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| fenster | Andreas Rockstein, 1985 | gemeinfrei |
+| staufer | Andreas Kieser, 1680er Jahre, Landesarchiv Baden-Württemberg | gemeinfrei |
+| manesse, fahne | Codex Manesse, UB Heidelberg, Cod. Pal. germ. 848, Bl. 32v. Die Fahne ist daraus geschnitten, der blaue Grund ergänzt | gemeinfrei |
+| wappen | Chronik von Weißenhorn, um 1600, Kantonsbibliothek Thurgau | gemeinfrei |
+| hang | eigene Darstellung nach Höhen des LGL | dl-de/by-2-0 |
+| balken, torscan, gatter | eigener Scan, 17. Februar 2024 | eigene Teile |
+
+Die genauen Links stehen in `src/belege.js` und in den Nachweisen der Seite.
+
+## Stammbaum-Tafel (`assets/tafel`)
+
+Nachzeichnung des „Blankenhornschen Stammbaums“ von C. Adolf Strattmann, Stuttgart 1908, nach dem [Foto von Hungchaka](https://commons.wikimedia.org/wiki/File:Blankenhorn_Stammbaum_Museum_M%C3%BCllheim.jpg), 2025, und eigenen Fotos. Restauriert, ergänzt und neu beschriftet. Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Auch der Zierrahmen der Bedienung stammt von dort.
+
+**Offen:** Die Lizenz des Fotos deckt das Foto ab, nicht das abgebildete Werk. Das Todesjahr Strattmanns ist nicht ermittelt. Gemeinfrei ist die Tafel in Deutschland, wenn er vor 1956 gestorben ist.
+
+## Weitere Bausteine
+
+| Teil | Quelle | Lizenz |
+|---|---|---|
+| Tierlaute, Amboss, Hufe in `assets/laute` | BigSoundBank, Joseph Sardin | CC0 1.0 |
+| Figuren in `assets/figuren` | Quaternius | CC0 1.0 |
+| `assets/film/schmiede.mp4` | eigene Szene mit Vorlagen von Poly Haven und MakeHuman/MPFB | Vorlagen CC0 1.0 |
+| three.js | three.js authors | MIT |
+| Fondamento, IM Fell DW Pica | über Fontsource | SIL OFL 1.1 |
+| esbuild, nur zum Bauen | Evan Wallace | MIT |
+
+Zeichnungen und Fotos der IG Burg Blankenhorn und von Burgwerk sind nicht enthalten, nur verlinkt.

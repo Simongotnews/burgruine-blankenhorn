@@ -1,0 +1,27 @@
+// Vorfahren der 3. bis 5. Generation, abgelesen vom Exemplar der Familie. Eltern und Kinder nach der Verästelung des Baums.
+// x,y,b,h: Schild in Tafeleinheiten; z: Zeilen auf dem Schild; e: Eltern; k: Kinder; w: Zusatz; u: Lesung nur wahrscheinlich
+export const NAMEN=[
+{id:'hans4',x:602,y:1246,b:46,h:31,z:['Hans Blankenhorn','[…]','zu Sirchingen'],t:'Hans Blankenhorn von Sirchingen',g:3,e:'Benz Blankenhorn, um 1420',k:'Hans und eine Tochter',w:'Das Schild nennt Besitz in Sirchingen. Geboren wurde er wohl um 1455.'},
+{id:'caspar',x:202.5,y:1168,b:45,h:26,z:['Caspar','n. c. 1482'],t:'Caspar, geboren um 1482',g:4,e:'Jörg Blankenhorn'},
+{id:'bach1',x:287,y:1168,b:44,h:27,z:['Jörg am Bach'],t:'Jörg am Bach',g:4,e:'Jörg Blankenhorn',k:'Jörg, Simon und Hans',w:'Zwei Brüder tragen auf der Tafel den Beinamen „am Bach“.'},
+{id:'falte',x:368,y:1166,b:50,h:32,z:['[…] Blankenhorn'],t:'[…] Blankenhorn',g:4,e:'Jörg Blankenhorn',k:'unter anderen Jacob und Caspar Blankenhorn',w:'Der Vorname liegt in einer Falte des Papiers und ist nicht lesbar.'},
+{id:'hans5',x:449,y:1168,b:45,h:27,z:['Hans Blankenhorn'],t:'Hans Blankenhorn',g:4,e:'Jörg Blankenhorn'},
+{id:'ludwig',x:526,y:1167,b:48,h:33,z:['Ludwig Blankenhorn','[…]','zu Gächingen'],t:'Ludwig Blankenhorn',g:4,e:'Jörg Blankenhorn',k:'Lutz, Michael, Claus und Bastian',w:'Das Schild nennt Gächingen. Als Todesjahr ist wohl 1551 angegeben.',u:1},
+{id:'bach2',x:592,y:1168,b:39,h:28,z:['Michael am Bach','1490','Bürger zu Urach'],t:'Michael am Bach, 1490',g:4,e:'Jörg Blankenhorn',k:'Nicolaus und Georg',w:'Er war Bürger zu Urach und hatte Güter zu Gächingen.'},
+{id:'hans6',x:654.5,y:1168,b:36,h:28,z:['Hans'],t:'Hans',g:4,e:'Hans Blankenhorn von Sirchingen',k:'fünf, darunter Jacob, Ulrich, Bernhard und Hans'},
+{id:'tochter',x:696,y:1170,b:25,h:24,z:['Eine Tochter'],t:'Eine Tochter',g:4,e:'Hans Blankenhorn von Sirchingen',w:'Ihr Vorname steht nicht auf der Tafel. Genannt wird Dettingen, vermutlich als Ort ihrer Heirat.'},
+{id:'neuffen',x:769,y:1167,b:48,h:33,z:['Hans Blankenhorn','[…]','Neuffen'],t:'Hans Blankenhorn von Neuffen',g:4,e:'Benz Blankenhorn von Sirchingen-Urach',k:'unter anderen Hans, Bastian und Jacob',w:'Nach der Tafel „urkundlich erwähnt“, am Ende steht Neuffen.',u:1},
+{id:'simon',x:158,y:1081,b:29,h:37,z:['Simon'],t:'Simon',g:5,e:'Jörg am Bach'},
+{id:'hans7',x:192,y:1081,b:28,h:37,z:['Hans'],t:'Hans',g:5,e:'Jörg am Bach'},
+{id:'jacob1',x:242,y:1081,b:32,h:37,z:['Jacob'],t:'Jacob',g:5,e:'[…] Blankenhorn'},
+{id:'caspar2',x:323,y:1081,b:48,h:38,z:['Caspar Blankenhorn','n. c. 1520'],t:'Caspar Blankenhorn, geboren um 1520',g:5,e:'[…] Blankenhorn',w:'Von ihm geht einer der starken Äste nach oben.'},
+{id:'lutz',x:470.5,y:1081,b:24,h:35,z:['Lutz'],t:'Lutz',g:5,e:'Ludwig Blankenhorn'},
+{id:'mich2',x:508.5,y:1081,b:23,h:35,z:['Michael'],t:'Michael',g:5,e:'Ludwig Blankenhorn'},
+{id:'claus',x:549,y:1080,b:38,h:37,z:['Claus','Blankenhorn'],t:'Claus Blankenhorn',g:5,e:'Ludwig Blankenhorn',w:'Sein Schild sitzt auf dem Hauptstamm, von hier aus wächst die Mitte des Baums weiter.'},
+{id:'bastian',x:586,y:1085,b:18,h:27,z:['Bastian'],t:'Bastian',g:5,e:'Ludwig Blankenhorn'},
+{id:'nico',x:627.5,y:1080,b:23,h:36,z:['Nicolaus'],t:'Nicolaus',g:5,e:'Michael am Bach'},
+{id:'georg',x:657,y:1080,b:23,h:37,z:['Georg','[…]','zu','Gächingen'],t:'Georg',g:5,e:'Michael am Bach',w:'Das Schild nennt Gächingen.'},
+{id:'jacob2',x:716.5,y:1085,b:16,h:27,z:['Jacob'],t:'Jacob',g:5,e:'Hans, Enkel des Benz'},
+{id:'ulrich',x:741,y:1085,b:18,h:27,z:['Ulrich'],t:'Ulrich',g:5,e:'Hans, Enkel des Benz'},
+{id:'bernh',x:769,y:1080,b:24,h:36,z:['Bernhard'],t:'Bernhard',g:5,e:'Hans, Enkel des Benz'},
+{id:'hans8',x:797,y:1080,b:23,h:36,z:['Hans'],t:'Hans',g:5,e:'Hans, Enkel des Benz'}];
