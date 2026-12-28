@@ -4,11 +4,14 @@
   "private": true,
   "description": "Die Geschichte der Burg Blankenhorn als begehbarer 3D-Film in einer einzigen HTML-Datei",
   "type": "module",
-  "scripts": { "build": "node werkzeuge/bauen.mjs" },
+  "scripts": {
+    "build": "node werkzeuge/bauen.mjs"
+  },
   "dependencies": {
     "@fontsource/fondamento": "^6.0.0",
     "@fontsource/im-fell-dw-pica": "^6.0.0",
     "esbuild": "^0.24.0",
     "three": "^0.170.0"
-  }
+  },
+  "license": "MIT"
 }

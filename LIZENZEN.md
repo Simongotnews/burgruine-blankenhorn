@@ -4,9 +4,13 @@ Stand 28.12.2026. Bilder sind verkleinert oder zugeschnitten, soweit nicht ander
 
 ## Eigene Teile
 
-Programmcode, 3D-Modell aus eigenem Scan, eigene Bilder, Texte, Musik und Geräusche: **Lizenz noch nicht festgelegt, bis dahin alle Rechte vorbehalten.** Ausgenommen sind die Bestandteile, die auf den unten genannten Daten und Werken beruhen.
+| Teil | Lizenz |
+|---|---|
+| Programmcode in `src` und `werkzeuge` | [MIT](https://opensource.org/license/mit), Wortlaut in `LICENSE` |
+| 3D-Modelle in `modelle`, eigene Bilder, Texte, Musik und Geräusche | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), Namensnennung: Projekt Burg Blankenhorn |
+| Stimme in `assets/stimme`, auch in `docs/index.html` | alle Rechte vorbehalten, nur zum Abspielen in dieser Seite. Kein Nachbilden der Stimme |
 
-Die Stimme (`assets/stimme`) ist eine persönliche Aufnahme. Sie darf nicht zum Nachbilden der Stimme verwendet werden.
+Für Bestandteile aus fremden Quellen gelten die Lizenzen in den folgenden Tabellen.
 
 ## Daten
 

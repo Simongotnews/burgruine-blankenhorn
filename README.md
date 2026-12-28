@@ -32,4 +32,4 @@ Die Druckskripte in `werkzeuge/druck` und die Skripte in `werkzeuge/tafel` dokum
 
 ## Rechte
 
-Siehe [LIZENZEN.md](LIZENZEN.md).
+Code: [MIT](LICENSE). Eigene Modelle, Bilder, Texte und Musik: CC BY-SA 4.0. Die Stimme ist ausgenommen, alle Rechte vorbehalten. Fremde Bestandteile und Quellen stehen in [LIZENZEN.md](LIZENZEN.md).
